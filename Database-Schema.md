@@ -21,7 +21,7 @@ Database Schema for the Pensieve project.
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
-| entry_title      | varchar   |                       |
+| entry_title      | varchar   | not null              |
 | content          | text      |                       |
 | user_id          | int       | not null              |
 | journal_id       | int       | not null              |
