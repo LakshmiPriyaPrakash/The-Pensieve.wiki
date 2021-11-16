@@ -1,10 +1,10 @@
-Database Schema for the Thought Catcher project.
+Database Schema for the Pensieve project.
 
 ## Schema snapshot
 
-![](https://res.cloudinary.com/lpriya/image/upload/v1637020498/Thought%20Catcher/Thought-Catcher-db_e4i5fd.png)
+![](https://res.cloudinary.com/lpriya/image/upload/v1637044315/Pensieve/Thought-Catcher-db_tq4zmt.png)
 
-## Users
+## users
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
@@ -15,7 +15,7 @@ Database Schema for the Thought Catcher project.
 | updated_at       | timestamp | not null              |
 
 
-## Entries
+## entries
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
@@ -27,12 +27,12 @@ Database Schema for the Thought Catcher project.
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
 
-* `user_id` references `Users` table
-* `journal_id` references `Journals` table
-* `tag_id` references `Tags` table
+* `user_id` references `users` table
+* `journal_id` references `journals` table
+* `tag_id` references `tags` table
 
 
-## Journals
+## journals
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
@@ -41,10 +41,10 @@ Database Schema for the Thought Catcher project.
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
 
-* `user_id` references `Users` table
+* `user_id` references `users` table
 
 
-## Tags
+## tags
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
@@ -53,4 +53,4 @@ Database Schema for the Thought Catcher project.
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
 
-* `user_id` references `Users` table
+* `user_id` references `users` table
