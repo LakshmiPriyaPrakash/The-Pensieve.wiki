@@ -8,6 +8,8 @@ Database Schema for the Pensieve project.
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
+| first_name       | varchar   | not null              |
+| last_name        | varchar   |                       |
 | username         | varchar   | not null, unique      |
 | email            | varchar   | not null, unique      |
 | hashed_password  | varchar   | not null              |
