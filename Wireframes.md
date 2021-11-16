@@ -1,4 +1,4 @@
-Wireframe for the Pensieve project.
+Wireframes for the Pensieve project.
 
 ## Home
 Clicking on Home in the navigation bar on the left shows a list of recent entries and journals created by the user. 
