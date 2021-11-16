@@ -2,7 +2,7 @@ Database Schema for the Pensieve project.
 
 ## Schema snapshot
 
-![](https://res.cloudinary.com/lpriya/image/upload/v1637053074/Pensieve/Pensieve-db_zee3nc.png)
+![](https://res.cloudinary.com/lpriya/image/upload/v1637087049/Pensieve/Pensieve-db_kxxkpu.png)
 
 ## users
 | column name      | data type | details               |
