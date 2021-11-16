@@ -2,7 +2,7 @@ Database Schema for the Pensieve project.
 
 ## Schema snapshot
 
-![](https://res.cloudinary.com/lpriya/image/upload/v1637087049/Pensieve/Pensieve-db_kxxkpu.png)
+![](https://res.cloudinary.com/lpriya/image/upload/v1637094786/Pensieve/Pensieve-db_zdhiql.png)
 
 ## users
 | column name      | data type | details               |
@@ -25,13 +25,11 @@ Database Schema for the Pensieve project.
 | content          | text      |                       |
 | user_id          | int       | not null              |
 | journal_id       | int       | not null              |
-| tag_id           | int       |                       |
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
 
 * `user_id` references `users` table
 * `journal_id` references `journals` table
-* `tag_id` references `tags` table
 
 
 ## journals
@@ -50,9 +48,18 @@ Database Schema for the Pensieve project.
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
-| tag_name         | varchar   | not null              |
+| tag_name         | varchar   | not null, unique      |
 | user_id          | int       | not null              |
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
 
 * `user_id` references `users` table
+
+## entries_tags
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| entry_id         | int       | not null, primary key |
+| tag_id           | int       | not null, primary key |
+
+* `entry_id` references `entries` table
+* `tag_id` references `tags` table
