@@ -2,7 +2,7 @@ Database Schema for the Pensieve project.
 
 ## Schema snapshot
 
-![](https://res.cloudinary.com/lpriya/image/upload/v1637044315/Pensieve/Thought-Catcher-db_tq4zmt.png)
+![](https://res.cloudinary.com/lpriya/image/upload/v1637053074/Pensieve/Pensieve-db_zee3nc.png)
 
 ## users
 | column name      | data type | details               |
@@ -36,7 +36,7 @@ Database Schema for the Pensieve project.
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
-| journal_name     | varchar   |                       |
+| journal_name     | varchar   | not null              |
 | user_id          | int       | not null              |
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
@@ -48,7 +48,7 @@ Database Schema for the Pensieve project.
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
-| tag_name         | varchar   |                       |
+| tag_name         | varchar   | not null              |
 | user_id          | int       | not null              |
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
