@@ -43,6 +43,7 @@ Database Schema for the Thought Catcher project.
 
 * `user_id` references `Users` table
 
+
 ## Tags
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
