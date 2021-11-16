@@ -36,7 +36,7 @@ Database Schema for the Pensieve project.
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | int       | not null, primary key |
-| journal_name     | varchar   | not null              |
+| journal_name     | varchar   | not null, unique      |
 | user_id          | int       | not null              |
 | created_at       | timestamp | not null              |
 | updated_at       | timestamp | not null              |
