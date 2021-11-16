@@ -1,1 +1,1 @@
-Welcome to the Thought-Catcher wiki!
+Welcome to the Pensieve wiki!
