@@ -29,7 +29,7 @@
       * Upon successful completion of the form, I would like the website to take me to my account dashboard.
     * When I enter invalid credentials:
       * I want the website to display error messages.
-        * So that I can enter the correct credentials and log in
+        * So that I can enter the correct credentials and log in.
 * As an unregistered and an unauthorized user, I can access the sign up form via the sign up link in the log in page.
 
 ### Log out
@@ -47,8 +47,7 @@
 ## Entries
 ### Create entries
 * As a logged in user, I want to be able to create new entries by clicking on any of the following:
-  * `Create New Entry` in the side navigation bar
-  * The plus button on the right end of the `Recent Entries` on the dashboard.
+  * `Create New Entry` in the side navigation bar.  
   * As a new user - clicking on the `Create new entry` card in `Recent Entries` on the dashboard.
     * Upon successful creation, I should be redirected to the details of the newly created entry.
 
@@ -74,6 +73,32 @@
 * As a logged in user, I want to delete the entries that are no longer relevant.
   * When I click on an entry, I'm redirected to a page that shows the entry details and an `delete` icon.
     * I can click on the `delete` icon to permanently the entry.
+
+## Journals
+### Create journals
+* As a logged in user, I want to be able to create new journals by clicking on:
+  * `Create New Journal` in the side navigation bar.
+
+### View journals
+* As a logged in user, I can view all my journals by clicking on:
+  * `Journals` in the side navigation bar.
+  * `Journals(number)` card in `Recent Journals` on the dashboard.
+
+### Journal details
+* As a logged in user, I can view the details of a specific journal:
+  * By clicking on `Journals` in the side navigation bar and then selecting a journal from the list of journals.
+    * I can also edit or delete the journal.
+
+### Edit journals
+* As a logged in user, I would like to edit my journals.
+  * When I click on an journal, I'm redirected to a page that shows the journal details and an `edit` icon.
+    * I can edit the journal name.
+    * I can click on `Update` button to save the changes.
+
+### Delete journals
+* As a logged in user, I want to delete the journals that are no longer relevant.
+  * When I click on an journal, I'm redirected to a page that shows the journal details and an `delete` icon.
+    * I can click on the `delete` icon to permanently the journal and its entries.
 
 ## Search
 * As a logged in user, I want to be able to search for entries and journals using keywords typed into a search field in the side navigation bar.
