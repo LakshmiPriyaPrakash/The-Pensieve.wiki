@@ -75,7 +75,7 @@
   * When I click on an entry, I'm redirected to a page that shows the entry details and an `delete` icon.
     * I can click on the `delete` icon to permanently the entry.
 
-### Search
+## Search
 * As a logged in user, I want to be able to search for entries and journals using keywords typed into a search field in the side navigation bar.
   * When I enter the search term in the search bar and press the enter key:
     * The entries and journals containing the keywords are displayed.
