@@ -2,7 +2,7 @@ Database Schema for the Pensieve project.
 
 ## Schema snapshot
 
-![](https://res.cloudinary.com/lpriya/image/upload/v1637094786/Pensieve/Pensieve-db_zdhiql.png)
+![](https://res.cloudinary.com/lpriya/image/upload/v1638274984/Pensieve/Pensieve-db1_f6js9r.png)
 
 ## users
 | column name      | data type | details               |
@@ -42,24 +42,3 @@ Database Schema for the Pensieve project.
 | updated_at       | timestamp | not null              |
 
 * `user_id` references `users` table
-
-
-## tags
-| column name      | data type | details               |
-|------------------|-----------|-----------------------|
-| id               | int       | not null, primary key |
-| tag_name         | varchar   | not null              |
-| user_id          | int       | not null              |
-| created_at       | timestamp | not null              |
-| updated_at       | timestamp | not null              |
-
-* `user_id` references `users` table
-
-## entries_tags
-| column name      | data type | details               |
-|------------------|-----------|-----------------------|
-| entry_id         | int       | not null, primary key |
-| tag_id           | int       | not null, primary key |
-
-* `entry_id` references `entries` table
-* `tag_id` references `tags` table
