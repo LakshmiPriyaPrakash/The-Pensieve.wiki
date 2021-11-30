@@ -62,7 +62,7 @@
 ### Entry details
 * As a logged in user, I would like to see a detailed view of the entries.
   * When I click on an entry, I'm redirected to a page that shows the complete entry and its details.
-    * I can edit or delete the entry.
+    * I can edit or delete the entry or move the entry to a different journal.
 
 ### Edit entries
 * As a logged in user, I would like to edit my entries.
